@@ -101,23 +101,35 @@ if (catGrid) {
     villa: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?q=80&w=900&auto=format&fit=crop',
   };
   const catSubs = {
-    beach: 'Wake up with the tide outside your balcony',
-    city: 'Skyline suites in the heart of the city',
-    mountain: 'Cedar cabins above the clouds',
-    villa: 'Private pools, party-ready, always classy',
+    beach: 'Step straight from your overwater deck into pristine, sapphire lagoons.',
+    city: 'Gaze at the shimmering skyline lights over the coastal horizon.',
+    mountain: 'Cedar logs, towering fireplaces and private hot tubs inside pine woods.',
+    villa: 'Pool terraces, high-decibel acoustics and custom wet-bars, party ready.',
   };
-  catGrid.innerHTML = Object.entries(CATEGORIES).map(([key, c], i) => `
+  const catBadges = {
+    beach: 'Lagoon access', city: 'Metropolitan skyline',
+    mountain: 'Deep detox retreat', villa: 'Party ready optimized',
+  };
+  catGrid.innerHTML = Object.entries(CATEGORIES).map(([key, c], i) => {
+    const catRooms = ROOMS.filter(r => r.category === key);
+    const from = Math.min(...catRooms.map(r => r.price));
+    return `
     <a class="cat-card rv" style="--d:${i * 0.08}s" href="rooms.html?cat=${key}">
-      <img src="${catImgs[key]}" alt="${c.label}" loading="lazy">
-      <div class="cat-shade"></div>
-      <div class="cat-glow"></div>
+      <div class="cat-media">
+        <img src="${catImgs[key]}" alt="${c.label}" loading="lazy">
+        <span class="cat-pill">${catBadges[key]}</span>
+        <span class="cat-price-badge">
+          <span class="cat-price-ic">${icon(c.icon)}</span>
+          <span class="cat-price"><small>From</small>${inr(from)}<small>/nt</small></span>
+        </span>
+      </div>
       <div class="cat-body">
-        <span class="cat-tag">${icon(c.icon)} ${ROOMS.filter(r => r.category === key).length} stays</span>
         <h3>${c.label}</h3>
         <p class="cat-sub">${catSubs[key]}</p>
-        <span class="cat-cta">Explore ${icon('arrow')}</span>
+        <span class="cat-cta">Explore Stays ${icon('arrow')}</span>
       </div>
-    </a>`).join('');
+    </a>`;
+  }).join('');
   // pointer glow + 3D tilt
   $$('.cat-card', catGrid).forEach(card => {
     card.addEventListener('pointermove', (e) => {
