@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rooms & Villas — StayNest</title>
+<meta name="description" content="Browse StayNest's verified beach rooms, city suites, mountain cabins and party villas. Filter by terrain, guests and price — preview before you book.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Outfit:wght@200..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34'><path d='M17 3L4 14v17h9v-9h8v9h9V14L17 3z' fill='%23c8a15f'/></svg>">
+</head>
+<body>
+
+<header class="nav solid">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="StayNest home">
+      <svg class="logo-mark" viewBox="0 0 34 34" fill="none" aria-hidden="true">
+        <path d="M17 3L4 14v17h9v-9h8v9h9V14L17 3z" fill="url(#lg)"/><path d="M13 31v-9h8v9" stroke="#14181d" stroke-width="1.4"/>
+        <defs><linearGradient id="lg" x1="4" y1="3" x2="30" y2="31"><stop stop-color="#e2c893"/><stop offset="1" stop-color="#c8a15f"/></linearGradient></defs>
+      </svg>
+      <b>Stay<em>Nest</em></b>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="rooms.html" class="active">Rooms</a>
+      <a href="index.html#properties">Villas</a>
+      <a href="testimonials.html">Testimonials</a>
+      <a href="index.html#contact">Contact</a>
+      <a href="#booking" class="btn btn-gold btn-sm nav-cta">Book Stay</a>
+    </nav>
+    <button class="nav-burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<div class="mobile-menu">
+  <a href="index.html">Home</a>
+  <a href="rooms.html">Rooms</a>
+  <a href="index.html#properties">Villas</a>
+  <a href="testimonials.html">Testimonials</a>
+  <a href="index.html#contact">Contact</a>
+  <a href="#booking" class="btn btn-gold">Book Stay</a>
+</div>
+
+<section class="page-hero on-dark">
+  <div class="ph-bg"><img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?q=80&w=1800&auto=format&fit=crop" alt=""></div>
+  <div class="wrap">
+    <span class="kicker rv in">Rooms & villas</span>
+    <h1 class="h-xl rv in" style="max-width:18ch">Every room here has been walked through by us first.</h1>
+    <p class="lede rv in" style="margin-top:16px">Filter by terrain, guests and budget. Every card opens a to-scale preview — book only what you’ve already seen.</p>
+  </div>
+</section>
+
+<div class="filter-bar">
+  <div class="wrap filter-row">
+    <div class="f-chips" id="catChips">
+      <button class="f-chip active" data-cat="all">All stays</button>
+      <button class="f-chip" data-cat="beach"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M2 12c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2M2 17c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2"/></svg>Beach</button>
+      <button class="f-chip" data-cat="city"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 21V9l4-2v14M7 21V11l5 2v8M12 21V5l5-2v18M17 21v-8l4 1v7M3 21h18"/></svg>City</button>
+      <button class="f-chip" data-cat="mountain"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 20L9.5 7l4 7.5L16 11l5 9H3z"/></svg>Mountain</button>
+      <button class="f-chip" data-cat="villa"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 21h18M5 21V10l7-6 7 6v11M9 21v-6h6v6"/></svg>Party villa</button>
+    </div>
+    <div class="f-selects">
+      <select id="fGuests" aria-label="Guests">
+        <option value="0">Any guests</option>
+        <option value="2">2+ guests</option>
+        <option value="4">4+ guests</option>
+        <option value="8">8+ guests</option>
+      </select>
+      <select id="fPrice" aria-label="Price">
+        <option value="all">Any price</option>
+        <option value="lo">Under ₹8,000</option>
+        <option value="mid">₹8,000 – ₹15,000</option>
+        <option value="hi">Above ₹15,000</option>
+      </select>
+      <select id="fSort" aria-label="Sort">
+        <option value="rec">Recommended</option>
+        <option value="rate">Highest rated</option>
+        <option value="asc">Price: low → high</option>
+        <option value="desc">Price: high → low</option>
+      </select>
+    </div>
+  </div>
+</div>
+
+<section class="section on-dark" style="padding-top:56px">
+  <div class="wrap">
+    <p class="f-count" id="fCount" style="margin-bottom:26px"></p>
+    <div class="rooms-grid" id="roomsGrid"></div>
+    <div class="rooms-empty" id="roomsEmpty">
+      <h3 class="h-l">No rooms match those filters.</h3>
+      <p>Try widening the price range or guest count — or ask Nest, our assistant, for a hand-picked match.</p>
+    </div>
+  </div>
+</section>
+
+<!-- booking -->
+<section class="section on-light2" id="booking">
+  <div class="wrap">
+    <div class="sec-head center rv">
+      <span class="kicker">Book your stay</span>
+      <h2 class="h-xl">Found the one? Hold it now.</h2>
+      <p class="lede">Request-first booking: nothing is charged until your host confirms.</p>
+    </div>
+    <div class="booking-panel rv-scale">
+      <div class="booking-side">
+        <h3>What happens after you click.</h3>
+        <p>Your request lands with the host and your named trip manager at the same time.</p>
+        <ul class="booking-perks">
+          <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 12.5l5 5L20 6.5"/></svg> Host confirms — average 22 minutes</li>
+          <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 12.5l5 5L20 6.5"/></svg> Payment link arrives on WhatsApp & email</li>
+          <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 12.5l5 5L20 6.5"/></svg> 3D preview link included in the confirmation</li>
+          <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 12.5l5 5L20 6.5"/></svg> Free cancellation windows on every stay</li>
+        </ul>
+      </div>
+      <div class="booking-form">
+        <form novalidate>
+          <div class="bf-grid">
+            <div class="bf-field full">
+              <label>Stay type</label>
+              <div class="stay-types">
+                <button class="stay-type active" data-type="beach"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M2 12c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2M2 17c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2M2 7c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2"/></svg>Beach</button>
+                <button class="stay-type" data-type="city"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 21V9l4-2v14M7 21V11l5 2v8M12 21V5l5-2v18M17 21v-8l4 1v7M3 21h18"/></svg>City</button>
+                <button class="stay-type" data-type="mountain"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 20L9.5 7l4 7.5L16 11l5 9H3z"/></svg>Mountain</button>
+                <button class="stay-type" data-type="villa"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 21h18M5 21V10l7-6 7 6v11M9 21v-6h6v6M10 10h4"/></svg>Villa</button>
+              </div>
+            </div>
+            <div class="bf-field">
+              <label for="bkin">Check-in</label>
+              <input type="date" id="bkin" name="checkin" required>
+            </div>
+            <div class="bf-field">
+              <label for="bkout">Check-out</label>
+              <input type="date" id="bkout" name="checkout" required>
+            </div>
+            <div class="bf-field">
+              <label>Guests</label>
+              <div class="guest-stepper">
+                <button type="button" data-step="-1" aria-label="Fewer guests">−</button>
+                <output>2 guests</output>
+                <button type="button" data-step="1" aria-label="More guests">+</button>
+              </div>
+            </div>
+            <div class="bf-field">
+              <label for="bkname">Full name</label>
+              <input type="text" id="bkname" name="fullname" placeholder="Aarav Sharma" required>
+            </div>
+            <div class="bf-field">
+              <label for="bkmail">Email</label>
+              <input type="email" id="bkmail" name="email" placeholder="you@example.com" required>
+            </div>
+            <div class="bf-field">
+              <label for="bkphone">Phone / WhatsApp</label>
+              <input type="tel" id="bkphone" name="phone" placeholder="+91 98…" required>
+            </div>
+            <div class="bf-field full"><div class="bf-summary"></div></div>
+            <div class="bf-field full">
+              <button type="submit" class="btn btn-gold btn-lg" style="width:100%">Request booking
+                <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+            </div>
+          </div>
+        </form>
+        <div class="bf-success">
+          <div class="ok-ring"><svg class="ic" viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 12.5l5 5L20 6.5"/></svg></div>
+          <h4>Request sent, <b>traveller</b>!</h4>
+          <p>Your trip manager is matching your dates now. Expect a WhatsApp confirmation in ~22 minutes. Nothing has been charged.</p>
+          <button class="btn btn-ink bf-again" style="margin-top:22px">Plan another stay</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-bottom" style="margin-top:0;border-top:none;padding-top:0">
+      <span>© <span class="year"></span> StayNest Hospitality Pvt. Ltd. · <a href="index.html">Home</a> · <a href="testimonials.html">Testimonials</a> · <a href="index.html#faq">FAQ</a></span>
+      <span><a href="#" onclick="return false">Privacy</a> · <a href="#" onclick="return false">Terms</a></span>
+    </div>
+  </div>
+</footer>
+
+<!-- quick preview modal -->
+<div class="modal-veil" id="previewVeil">
+  <div class="modal preview-modal">
+    <button class="modal-x" aria-label="Close" style="z-index:5">×</button>
+    <div class="pm-gallery">
+      <img id="pmMain" src="" alt="">
+      <div class="pm-thumbs" id="pmThumbs"></div>
+    </div>
+    <div class="pm-body">
+      <h3 id="pmName"></h3>
+      <div class="pm-meta" id="pmMeta"></div>
+      <p id="pmDesc" style="color:var(--tx-dim-dark);font-size:.94rem"></p>
+      <div class="pm-foot">
+        <div class="prop-price" style="color:var(--gold-2)" id="pmPrice"></div>
+        <a class="btn btn-gold" id="pmLink" href="#">Open full room
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<button class="ai-fab" id="aiFab" aria-label="Open stay assistant">
+  <span class="ai-pulse"></span>
+  <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 21l1.9-5.4A8 8 0 1 1 21 12z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></svg>
+  Find me a stay
+</button>
+<aside class="ai-panel" id="aiPanel" aria-label="Stay assistant">
+  <div class="ai-head">
+    <div class="ai-avatar"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M17 3L4 14v7h5v-6h6v6h5v-7L17 3z" transform="translate(-2.5 0)"/></svg></div>
+    <div><b>Nest — stay assistant</b><span>online</span></div>
+    <button class="ai-close" aria-label="Close">×</button>
+  </div>
+  <div class="ai-body"></div>
+  <div class="ai-foot">
+    <input type="text" placeholder="Try “cabin near a river”…" aria-label="Message">
+    <button aria-label="Send"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M21.5 4.5L3 11.5l5.5 2 2 6 3-4 5 3.5 3-14.5z"/></svg></button>
+  </div>
+</aside>
+
+<button class="to-top" aria-label="Back to top"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></button>
+
+<script type="module" src="js/main.js"></script>
+<script type="module" src="js/page-rooms.js"></script>
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Testimonials — StayNest</title>
+<meta name="description" content="Video testimonials, written reviews and success stories from StayNest guests across India.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Outfit:wght@200..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34'><path d='M17 3L4 14v17h9v-9h8v9h9V14L17 3z' fill='%23c8a15f'/></svg>">
+</head>
+<body>
+
+<header class="nav solid">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="StayNest home">
+      <svg class="logo-mark" viewBox="0 0 34 34" fill="none" aria-hidden="true">
+        <path d="M17 3L4 14v17h9v-9h8v9h9V14L17 3z" fill="url(#lg)"/><path d="M13 31v-9h8v9" stroke="#14181d" stroke-width="1.4"/>
+        <defs><linearGradient id="lg" x1="4" y1="3" x2="30" y2="31"><stop stop-color="#e2c893"/><stop offset="1" stop-color="#c8a15f"/></linearGradient></defs>
+      </svg>
+      <b>Stay<em>Nest</em></b>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="rooms.html">Rooms</a>
+      <a href="index.html#properties">Villas</a>
+      <a href="testimonials.html" class="active">Testimonials</a>
+      <a href="index.html#contact">Contact</a>
+      <a href="rooms.html#booking" class="btn btn-gold btn-sm nav-cta">Book Stay</a>
+    </nav>
+    <button class="nav-burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<div class="mobile-menu">
+  <a href="index.html">Home</a>
+  <a href="rooms.html">Rooms</a>
+  <a href="index.html#properties">Villas</a>
+  <a href="testimonials.html">Testimonials</a>
+  <a href="index.html#contact">Contact</a>
+</div>
+
+<section class="page-hero on-dark">
+  <div class="ph-bg"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1800&auto=format&fit=crop" alt=""></div>
+  <div class="wrap">
+    <span class="kicker rv in">Testimonials</span>
+    <h1 class="h-xl rv in" style="max-width:20ch">The room matched the preview. Every time. That’s the whole review.</h1>
+    <p class="lede rv in" style="margin-top:16px">12,400+ stays hosted, rated 4.9. Here’s what checking out happy sounds like.</p>
+  </div>
+</section>
+
+<section class="section on-dark" style="padding-top:56px">
+  <div class="wrap">
+    <div class="trust-strip" style="border-top:none;margin-top:0;padding-top:0">
+      <div class="rv"><div class="t-num" style="color:var(--gold-2)"><span data-count="4.9" data-dec="1">0</span><small>★</small></div><div class="t-label" style="color:var(--tx-dim-dark)">Average rating</div></div>
+      <div class="rv" style="--d:.07s"><div class="t-num" style="color:var(--gold-2)"><span data-count="96">0</span>%</div><div class="t-label" style="color:var(--tx-dim-dark)">Would rebook</div></div>
+      <div class="rv" style="--d:.14s"><div class="t-num" style="color:var(--gold-2)"><span data-count="4200">0</span>+</div><div class="t-label" style="color:var(--tx-dim-dark)">Written reviews</div></div>
+      <div class="rv" style="--d:.21s"><div class="t-num" style="color:var(--gold-2)"><span data-count="0.4" data-dec="1">0</span>%</div><div class="t-label" style="color:var(--tx-dim-dark)">Host cancellations</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section on-dark2" style="padding-top:30px">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kicker">Video testimonials</span>
+      <h2 class="h-l">Press play on three real trips.</h2>
+    </div>
+    <div class="video-grid" data-videos></div>
+  </div>
+</section>
+
+<section class="section on-light">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kicker">Written reviews</span>
+      <h2 class="h-l">In their own words.</h2>
+    </div>
+    <div class="testi-grid" id="allTesti"></div>
+  </div>
+</section>
+
+<section class="section on-dark">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kicker">Success stories</span>
+      <h2 class="h-l">Two bookings we’ll never forget.</h2>
+    </div>
+    <div class="about-grid" style="align-items:start">
+      <article class="rv-l" style="border:1px solid var(--line);border-radius:var(--r);padding:clamp(24px,3.5vw,42px);background:rgba(255,255,255,.02)">
+        <span class="kicker">The 34-guest wedding week</span>
+        <h3 class="h-l" style="margin-bottom:16px">Three villas, one lake, zero hiccups.</h3>
+        <p style="color:var(--tx-dim-dark)">When the Kapoor–Nair wedding needed housing for 34 guests across a week in Udaipur, StayNest block-booked three lakefront villas, synchronised check-ins, arranged boat transfers, and put two trip managers on the ground. The couple previewed every room in 3D and assigned guests to specific rooms before anyone flew in.</p>
+        <p style="color:var(--gold-2);margin-top:18px;font-weight:600">“Not one relative complained about their room. If you’re Indian, you know that’s a miracle.” — Rhea Kapoor-Nair</p>
+      </article>
+      <article class="rv-r" style="border:1px solid var(--line);border-radius:var(--r);padding:clamp(24px,3.5vw,42px);background:rgba(255,255,255,.02)">
+        <span class="kicker">The 90-day workation</span>
+        <h3 class="h-l" style="margin-bottom:16px">A startup moved to the mountains.</h3>
+        <p style="color:var(--tx-dim-dark)">A nine-person Bengaluru team booked the Mussoorie Ridge Chalet and two neighbouring cabins for a full quarter. StayNest verified fibre speeds on video before booking, negotiated a long-stay rate, and handled a mid-stay room swap when the team grew by two. They shipped their v2 from the ridge.</p>
+        <p style="color:var(--gold-2);margin-top:18px;font-weight:600">“Cheaper than our Bengaluru office, and the standups had snow peaks in the background.” — Farhan A., founder</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section on-light2">
+  <div class="wrap" style="text-align:center">
+    <span class="kicker rv" style="justify-content:center">Your turn</span>
+    <h2 class="h-xl rv">The next story checks in soon.</h2>
+    <p class="lede rv" style="margin:16px auto 30px">Walk through a room tonight. Book it in a minute. Tell us how it went.</p>
+    <a class="btn btn-gold btn-lg rv" href="rooms.html">Browse verified stays
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-bottom" style="margin-top:0;border-top:none;padding-top:0">
+      <span>© <span class="year"></span> StayNest Hospitality Pvt. Ltd. · <a href="index.html">Home</a> · <a href="rooms.html">Rooms</a> · <a href="index.html#faq">FAQ</a></span>
+      <span><a href="#" onclick="return false">Privacy</a> · <a href="#" onclick="return false">Terms</a></span>
+    </div>
+  </div>
+</footer>
+
+<div class="modal-veil video-veil" id="videoVeil">
+  <div class="modal">
+    <button class="modal-x" aria-label="Close">×</button>
+    <div class="video-ph">
+      <div>
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M10 8.5l5 3.5-5 3.5v-7z" fill="currentColor"/></svg>
+        <h3 id="videoName" style="color:var(--cream);margin-bottom:8px"></h3>
+        <p style="color:var(--tx-dim-dark);font-size:.9rem">Video testimonial — placeholder. Drop the final cut here (mp4/webm) when production wraps.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<button class="to-top" aria-label="Back to top"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></button>
+
+<script type="module" src="js/main.js"></script>
+<script type="module">
+  import { TESTIMONIALS } from './js/data.js';
+  import { testiCard } from './js/main.js';
+  const grid = document.getElementById('allTesti');
+  grid.innerHTML = TESTIMONIALS.map(testiCard).join('');
+  const io = new IntersectionObserver((ents) => {
+    ents.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.08 });
+  grid.querySelectorAll('.rv').forEach(el => io.observe(el));
+</script>
+</body>
+</html>

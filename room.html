@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Room — StayNest</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Outfit:wght@200..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34'><path d='M17 3L4 14v17h9v-9h8v9h9V14L17 3z' fill='%23c8a15f'/></svg>">
+</head>
+<body>
+
+<header class="nav solid">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="StayNest home">
+      <svg class="logo-mark" viewBox="0 0 34 34" fill="none" aria-hidden="true">
+        <path d="M17 3L4 14v17h9v-9h8v9h9V14L17 3z" fill="url(#lg)"/><path d="M13 31v-9h8v9" stroke="#14181d" stroke-width="1.4"/>
+        <defs><linearGradient id="lg" x1="4" y1="3" x2="30" y2="31"><stop stop-color="#e2c893"/><stop offset="1" stop-color="#c8a15f"/></linearGradient></defs>
+      </svg>
+      <b>Stay<em>Nest</em></b>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="rooms.html" class="active">Rooms</a>
+      <a href="index.html#properties">Villas</a>
+      <a href="testimonials.html">Testimonials</a>
+      <a href="index.html#contact">Contact</a>
+      <a href="rooms.html#booking" class="btn btn-gold btn-sm nav-cta">Book Stay</a>
+    </nav>
+    <button class="nav-burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<div class="mobile-menu">
+  <a href="index.html">Home</a>
+  <a href="rooms.html">Rooms</a>
+  <a href="index.html#properties">Villas</a>
+  <a href="testimonials.html">Testimonials</a>
+  <a href="index.html#contact">Contact</a>
+</div>
+
+<main class="section on-dark rd-hero" style="padding-bottom:40px">
+  <div class="wrap">
+    <p style="margin-bottom:18px;font-size:.86rem;color:var(--tx-dim-dark)">
+      <a href="rooms.html" style="color:var(--gold-2)">← All rooms</a>
+    </p>
+    <div class="rd-gallery" id="rdGallery"></div>
+    <div class="rd-cols">
+      <div class="rd-main">
+        <span class="kicker" id="rdCat"></span>
+        <h1 id="rdName"></h1>
+        <div class="rd-sub" id="rdSub"></div>
+        <p class="rd-desc" id="rdDesc"></p>
+        <div class="rd-tags" id="rdTags"></div>
+        <div class="rd-amens">
+          <h3>What this stay includes</h3>
+          <div class="rd-amens-grid" id="rdAmens"></div>
+        </div>
+        <div class="rd-amens">
+          <h3 class="rd-reviews-h">What guests said</h3>
+          <div class="testi-grid" id="rdReviews" style="grid-template-columns:1fr 1fr"></div>
+        </div>
+      </div>
+      <aside class="rd-book">
+        <div class="rdb-price" id="rdPrice"></div>
+        <div class="rdb-rate" id="rdRate"></div>
+        <form novalidate>
+          <div class="bf-grid" style="grid-template-columns:1fr 1fr;gap:12px">
+            <div class="bf-field">
+              <label for="rdin">Check-in</label>
+              <input type="date" id="rdin" name="checkin" required>
+            </div>
+            <div class="bf-field">
+              <label for="rdout">Check-out</label>
+              <input type="date" id="rdout" name="checkout" required>
+            </div>
+            <div class="bf-field full">
+              <label>Guests</label>
+              <div class="guest-stepper">
+                <button type="button" data-step="-1" aria-label="Fewer guests">−</button>
+                <output>2 guests</output>
+                <button type="button" data-step="1" aria-label="More guests">+</button>
+              </div>
+            </div>
+          </div>
+          <div class="rdb-calc" id="rdCalc"></div>
+          <button type="submit" class="btn btn-gold btn-lg" style="width:100%;margin-top:16px">Request this room
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+          <p style="font-size:.78rem;color:var(--tx-dim-light);text-align:center;margin-top:12px">No charge until the host confirms · Free cancellation 48h</p>
+        </form>
+        <div class="bf-success">
+          <div class="ok-ring"><svg class="ic" viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 12.5l5 5L20 6.5"/></svg></div>
+          <h4>Request sent!</h4>
+          <p>The host has your dates. Confirmation lands on WhatsApp in ~22 minutes.</p>
+          <button class="btn btn-ink bf-again" style="margin-top:18px">Change dates</button>
+        </div>
+      </aside>
+    </div>
+  </div>
+</main>
+
+<section class="section on-light" style="padding-top:64px">
+  <div class="wrap">
+    <div class="sec-head split rv in">
+      <div>
+        <span class="kicker">Keep looking</span>
+        <h2 class="h-l">Similar stays</h2>
+      </div>
+      <a class="btn btn-ink btn-sm" href="rooms.html">All rooms</a>
+    </div>
+    <div class="prop-grid" id="rdSimilar"></div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-bottom" style="margin-top:0;border-top:none;padding-top:0">
+      <span>© <span class="year"></span> StayNest Hospitality Pvt. Ltd. · <a href="index.html">Home</a> · <a href="rooms.html">Rooms</a> · <a href="index.html#faq">FAQ</a></span>
+      <span><a href="#" onclick="return false">Privacy</a> · <a href="#" onclick="return false">Terms</a></span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" aria-label="Back to top"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></button>
+
+<script type="module" src="js/main.js"></script>
+<script type="module" src="js/page-room.js"></script>
+</body>
+</html>
