@@ -1,0 +1,16 @@
+{
+  "name": "stay-nest",
+  "version": "1.0.0",
+  "description": "StayNest — premium room-booking site with a scroll-driven 360° photographic walkthrough hero.",
+  "private": true,
+  "scripts": {
+    "start": "npx serve . -l 8080",
+    "dev": "python3 -m http.server 8080"
+  },
+  "keywords": [
+    "static-site",
+    "three.js",
+    "room-booking"
+  ],
+  "license": "UNLICENSED"
+}
